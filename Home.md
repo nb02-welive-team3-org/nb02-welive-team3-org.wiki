@@ -22,7 +22,7 @@
 
 #### 🧷 규칙 수립
 
-- ✍️ [Git Commit 규칙](./Git commit-규칙)
+- ✍️ [Git Commit 규칙](./Gitcommit-규칙)
 - 🔀 [PR 작성 및 머지 기준](./규칙수립-PR)
 - 🎨 [네이밍 컨벤션 및 코드 컨벤션 (Airbnb)](./네이밍 및 코드-컨벤션)
 
