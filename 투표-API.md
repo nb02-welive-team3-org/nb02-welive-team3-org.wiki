@@ -532,9 +532,3 @@ Poll Scheduler를 수동으로 실행하여 마감된 투표를 처리합니다.
    - 입주민은 제한적 접근
 
 ---
-
-## 🔗 관련 문서
-
-- [[프로젝트 README](https://claude.ai/README.md)](../README.md)
-- [[데이터베이스 설계](https://claude.ai/chat/database-schema.md)](./database-schema.md)
-- [[API 테스트 가이드](https://claude.ai/chat/api-testing-guide.md)](./api-testing-guide.md)
