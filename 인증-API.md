@@ -38,6 +38,26 @@
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | POST | auth/cleanup| ADMIN | - | - | - |
 
+## 유닛 테스트
+### 회원가입
+<img width="557" height="201" alt="스크린샷 2025-10-31 오후 3 01 10" src="https://github.com/user-attachments/assets/1a6f7a71-28d6-4b14-a312-1d7287d7845d" /><br>
+<img width="614" height="201" alt="스크린샷 2025-10-31 오후 3 01 25" src="https://github.com/user-attachments/assets/6ffae2d1-6354-4ad7-a1c7-f0a979e824d1" /><br>
+<img width="683" height="226" alt="스크린샷 2025-10-31 오후 3 01 38" src="https://github.com/user-attachments/assets/38a52bd5-3cc8-49be-8dc7-d5772038381b" /><br>
+
+### 로그인
+<img width="705" height="250" alt="스크린샷 2025-10-31 오후 3 00 48" src="https://github.com/user-attachments/assets/ee2fbf6d-e4be-4c47-ad86-123fdd93520a" /><br>
+
+### 승인/거절
+<img width="655" height="227" alt="스크린샷 2025-10-31 오후 3 01 57" src="https://github.com/user-attachments/assets/c38b2c6f-f3a7-4cd3-a35b-905d536a6da2" /><br>
+<img width="657" height="224" alt="스크린샷 2025-10-31 오후 3 02 09" src="https://github.com/user-attachments/assets/3753e13f-1dcc-441a-9a36-7ce02d970129" /><br>
+
+### 삭제
+<img width="678" height="225" alt="스크린샷 2025-10-31 오후 3 02 24" src="https://github.com/user-attachments/assets/1423299e-6881-4ea6-ad73-47137e453675" /><br>
+
+## 통합 테스트
+<img width="875" height="588" alt="스크린샷 2025-10-31 오후 3 24 53" src="https://github.com/user-attachments/assets/3c53f876-66c1-436a-a95b-b6143f964adb" /><br>
+
+
 ## 관련 미들웨어
 
 ### allow.middleware.ts
