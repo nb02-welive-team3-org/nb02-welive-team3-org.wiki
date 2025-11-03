@@ -138,3 +138,23 @@
 <pre class="overflow-visible!" data-start="3519" data-end="3564"><div class="contain-inline-size rounded-2xl relative bg-token-sidebar-surface-primary"><div class="sticky top-9"><div class="absolute end-0 bottom-0 flex h-9 items-center pe-2"><div class="bg-token-bg-elevated-secondary text-token-text-secondary flex items-center gap-4 rounded-sm px-2 font-sans text-xs"></div></div></div><div class="overflow-y-auto p-4" dir="ltr"><code class="whitespace-pre! language-json"><span><span><span class="hljs-punctuation">{</span></span><span> </span><span><span class="hljs-attr">"message"</span></span><span><span class="hljs-punctuation">:</span></span><span> </span><span><span class="hljs-string">"정상적으로 삭제 처리되었습니다"</span></span><span> </span><span><span class="hljs-punctuation">}</span></span></span></code></div></div></pre><!--EndFragment-->
 </body>
 </html>
+
+## 공지사항 API 데스트 
+
+### 공지사항 생성 
+<img width="906" height="427" alt="공지사항 등록 2025-11-03 112532" src="https://github.com/user-attachments/assets/244af41c-08e9-481a-82e0-6d805423f071" />
+
+### 공지사항 조회 
+<img width="902" height="920" alt="공지사항 목록 조회 1 2025-11-03 112646" src="https://github.com/user-attachments/assets/06bd79cb-25d9-447e-9de4-3a4c27b62d57" />
+<img width="908" height="925" alt="공지 사항 목록 조회 2 2025-11-03 112731" src="https://github.com/user-attachments/assets/dc18a052-a948-4833-a901-2b2be8d437f1" />
+
+### 공지사항 상세 조회 
+<img width="792" height="777" alt="공지사항 상세 조회  2025-11-03 141400" src="https://github.com/user-attachments/assets/809a2518-a455-4ff9-86f9-0b7d9e7b778a" />
+
+
+### 공지사항 수정 
+<img width="788" height="475" alt="공지사항 수정  2025-11-03 134427" src="https://github.com/user-attachments/assets/49d7e844-202c-4afe-87b6-e9369f001b25" />
+
+### 공지사항 삭제 
+<img width="756" height="502" alt="공지사항 삭제  2025-11-03 134535" src="https://github.com/user-attachments/assets/53123634-cb7b-4a63-949e-a38712c55639" />
+
