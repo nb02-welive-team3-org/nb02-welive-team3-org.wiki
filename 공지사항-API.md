@@ -15,7 +15,8 @@ Test: Jest + Supertest
 <div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
 <html>
 <body>
-<!--StartFragment--><html><head></head><body>
+<!--StartFragment--><h3 data-start="93" data-end="111">공지사항 (Notices)</h3>
+<div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
 Method | Endpoint | 설명 | 권한
 -- | -- | -- | --
 POST | /api/notices | 공지 생성 | 관리자 또는 작성 권한 보유자
@@ -24,7 +25,7 @@ GET | /api/notices/{noticeId} | 공지 상세 조회 | 전체
 PATCH | /api/notices/{noticeId} | 공지 수정 | 작성자 또는 관리자
 DELETE | /api/notices/{noticeId} | 공지 삭제 | 작성자 또는 관리자
 
-</body></html><!--EndFragment-->
+</div></div><!--EndFragment-->
 </body>
 </html>
 
