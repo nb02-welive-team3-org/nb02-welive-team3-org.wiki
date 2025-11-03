@@ -37,7 +37,8 @@ Test: Jest + Supertest
 <h2 data-start="1331" data-end="1366">📜 공지 목록 조회 — <code data-start="1348" data-end="1366">GET /api/notices</code></h2>
 <h3 data-start="1368" data-end="1384">Query Params</h3>
 <div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
-<img width="1082" height="377" alt="image" src="https://github.com/user-attachments/assets/d0dc04e8-6bed-45e6-9bee-e632b27746aa" />
+<img width="1010" height="307" alt="image" src="https://github.com/user-attachments/assets/ccb5c9f5-0642-4230-ad8f-f01284cea96b" />
+
 
 </div></div>
 <h3 data-start="1767" data-end="1785">Response (200)</h3>
