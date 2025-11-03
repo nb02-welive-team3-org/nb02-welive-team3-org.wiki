@@ -13,6 +13,9 @@ Test: Jest + Supertest
 <!--StartFragment--><h1 data-start="66" data-end="83">📂 API 엔드포인트 목록</h1>
 <h2 data-start="85" data-end="106">1️⃣ 공지사항 (Notices)</h2>
 <div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
 Method | Endpoint | 설명 | 권한
 -- | -- | -- | --
 POST | /api/notices | 공지 생성 | 관리자 또는 작성 권한 보유자
@@ -20,6 +23,10 @@ GET | /api/notices | 공지 목록 조회 | 전체
 GET | /api/notices/{noticeId} | 공지 상세 조회 | 전체
 PATCH | /api/notices/{noticeId} | 공지 수정 | 작성자 또는 관리자
 DELETE | /api/notices/{noticeId} | 공지 삭제 | 작성자 또는 관리자
+
+</body></html><!--EndFragment-->
+</body>
+</html>
 
 </div></div>
 <h3 data-start="1767" data-end="1785">Response (200)</h3>
