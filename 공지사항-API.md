@@ -1,12 +1,12 @@
 📌 개요
-주민 투표 시스템은 아파트 입주민들이 다양한 안건에 대해 투표를 진행하고 참여할 수 있는 기능을 제공합니다.
+공지사항은 아파트 입주민들한테 다양한 공지사항에 대해 알려주는 기능을 제공합니다.
 
 기술 스택
-Backend: Node.js + TypeScript + Express
-Database: TypeORM + PostgreSQL
-Validation: Zod
-Style: 함수형 프로그래밍
-Test: Jest + Supertest
+* Backend: Node.js + TypeScript + Express
+* Database: TypeORM + PostgreSQL
+* Validation: Zod
+* Style: 함수형 프로그래밍
+* Test: Jest + Supertest
 
 <html>
 <body>
