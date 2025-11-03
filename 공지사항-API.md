@@ -13,17 +13,36 @@ Test: Jest + Supertest
 <!--StartFragment--><h1 data-start="66" data-end="83">📂 API 엔드포인트 목록</h1>
 <img width="1176" height="467" alt="image" src="https://github.com/user-attachments/assets/2417a152-c83c-45b0-8abf-464f2009e279" />
 
-<h2 data-start="85" data-end="106">1️⃣ 공지사항 (Notices)</h2>
-<div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
 <html>
 <body>
-<!--StartFragment--><h3 data-start="93" data-end="111">공지사항 (Notices)</h3>
+<!--StartFragment--><h2 data-start="957" data-end="990">▶️ 공지 생성 — <code data-start="971" data-end="990">POST /api/notices</code></h2>
+<h3 data-start="992" data-end="1026">Request Body (CreateNoticeDto)</h3>
+<pre class="overflow-visible!" data-start="1027" data-end="1224"><div class="contain-inline-size rounded-2xl relative bg-token-sidebar-surface-primary"><div class="sticky top-9"><div class="absolute end-0 bottom-0 flex h-9 items-center pe-2"><div class="bg-token-bg-elevated-secondary text-token-text-secondary flex items-center gap-4 rounded-sm px-2 font-sans text-xs"></div></div></div><div class="overflow-y-auto p-4" dir="ltr"><code class="whitespace-pre! language-json"><span><span><span class="hljs-punctuation">{</span></span><span>
+  </span><span><span class="hljs-attr">"title"</span></span><span><span class="hljs-punctuation">:</span></span><span> </span><span><span class="hljs-string">"제목"</span></span><span><span class="hljs-punctuation">,</span></span><span>
+  </span><span><span class="hljs-attr">"content"</span></span><span><span class="hljs-punctuation">:</span></span><span> </span><span><span class="hljs-string">"본문"</span></span><span><span class="hljs-punctuation">,</span></span><span>
+  </span><span><span class="hljs-attr">"boardId"</span></span><span><span class="hljs-punctuation">:</span></span><span> </span><span><span class="hljs-string">"보드 UUID"</span></span><span><span class="hljs-punctuation">,</span></span><span>
+  </span><span><span class="hljs-attr">"isPinned"</span></span><span><span class="hljs-punctuation">:</span></span><span> </span><span><span class="hljs-literal"><span class="hljs-keyword">true</span></span></span><span></span><span><span class="hljs-punctuation">,</span></span><span>
+  </span><span><span class="hljs-attr">"startDate"</span></span><span><span class="hljs-punctuation">:</span></span><span> </span><span><span class="hljs-string">"2025-06-01T00:00:00Z"</span></span><span><span class="hljs-punctuation">,</span></span><span>
+  </span><span><span class="hljs-attr">"endDate"</span></span><span><span class="hljs-punctuation">:</span></span><span> </span><span><span class="hljs-string">"2025-06-10T00:00:00Z"</span></span><span><span class="hljs-punctuation">,</span></span><span>
+  </span><span><span class="hljs-attr">"category"</span></span><span><span class="hljs-punctuation">:</span></span><span> </span><span><span class="hljs-string">"COMMUNITY"</span></span><span>
+</span><span><span class="hljs-punctuation">}</span></span><span>
+</span></span></code></div></div></pre>
+<blockquote data-start="1225" data-end="1258">
+<p data-start="1227" data-end="1258"><code data-start="1227" data-end="1235">userId</code>는 서버에서 <strong data-start="1242" data-end="1249">JWT</strong>로 추출해 사용.</p>
+</blockquote>
+<h3 data-start="1260" data-end="1278">Response (201)</h3>
+<pre class="overflow-visible!" data-start="1279" data-end="1324"><div class="contain-inline-size rounded-2xl relative bg-token-sidebar-surface-primary"><div class="sticky top-9"><div class="absolute end-0 bottom-0 flex h-9 items-center pe-2"><div class="bg-token-bg-elevated-secondary text-token-text-secondary flex items-center gap-4 rounded-sm px-2 font-sans text-xs"></div></div></div><div class="overflow-y-auto p-4" dir="ltr"><code class="whitespace-pre! language-json"><span><span><span class="hljs-punctuation">{</span></span><span> </span><span><span class="hljs-attr">"message"</span></span><span><span class="hljs-punctuation">:</span></span><span> </span><span><span class="hljs-string">"정상적으로 등록 처리되었습니다"</span></span><span> </span><span><span class="hljs-punctuation">}</span></span><span>
+</span></span></code></div></div></pre>
+<hr data-start="1326" data-end="1329">
+<h2 data-start="1331" data-end="1366">📜 공지 목록 조회 — <code data-start="1348" data-end="1366">GET /api/notices</code></h2>
+<h3 data-start="1368" data-end="1384">Query Params</h3>
 <div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
-
-
-</div></div><!--EndFragment-->
-</body>
-</html>
+이름 | 타입 | 설명 | 기본값
+-- | -- | -- | --
+page | number | 페이지 번호 | 1
+limit | number | 페이지당 항목 수 | 11
+category | enum | 공지 분류 필터 | -
+search | string | 검색어(제목/내용) | -
 
 </div></div>
 <h3 data-start="1767" data-end="1785">Response (200)</h3>
