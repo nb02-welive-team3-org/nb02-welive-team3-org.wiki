@@ -6,8 +6,8 @@
 |--------|------------|------|----------|------|------|
 | POST | `/api/comments` | USER | - | - | content, boardId, boardType |
 | GET | `/api/comments` | USER | - | boardId, boardType | - |
-| PATCH | `/api/comments/:commentId` | USER | commentId | - | content |
-| DELETE | `/api/comments/:commentId` | USER | commentId | - | - |
+| PATCH | `/api/comments/:id` | USER | commentId | - | content |
+| DELETE | `/api/comments/:id` | USER | commentId | - | - |
 
 
 ## 엔티티 구조 (`Comment`)
