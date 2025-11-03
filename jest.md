@@ -12,3 +12,11 @@
 **`votes`**
 
 <img width="573" height="150" alt="image (2)" src="https://github.com/user-attachments/assets/7a8b2a6a-8a65-4ebc-94a5-1b85d6e1d7f7" />
+
+---
+
+## 📌 입주민 명부
+
+**`residents`**
+
+<img width="767" height="702" alt="image" src="https://github.com/user-attachments/assets/2b1fe79b-6b00-48f5-a3b6-bc8c9b4f6a41" />
