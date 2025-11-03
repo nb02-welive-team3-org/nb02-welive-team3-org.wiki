@@ -34,12 +34,19 @@ Test: Jest + Supertest
 <h2 data-start="1331" data-end="1366">📜 공지 목록 조회 — <code data-start="1348" data-end="1366">GET /api/notices</code></h2>
 <h3 data-start="1368" data-end="1384">Query Params</h3>
 <div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
 이름 | 타입 | 설명 | 기본값
 -- | -- | -- | --
 page | number | 페이지 번호 | 1
 limit | number | 페이지당 항목 수 | 11
 category | enum | 공지 분류 필터 | -
 search | string | 검색어(제목/내용) | -
+
+</body></html><!--EndFragment-->
+</body>
+</html>
 
 </div></div>
 <h3 data-start="1767" data-end="1785">Response (200)</h3>
