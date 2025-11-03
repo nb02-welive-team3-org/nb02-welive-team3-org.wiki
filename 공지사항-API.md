@@ -11,13 +11,14 @@ Test: Jest + Supertest
 <html>
 <body>
 <!--StartFragment--><h1 data-start="66" data-end="83">📂 API 엔드포인트 목록</h1>
+<img width="1176" height="467" alt="image" src="https://github.com/user-attachments/assets/2417a152-c83c-45b0-8abf-464f2009e279" />
+
 <h2 data-start="85" data-end="106">1️⃣ 공지사항 (Notices)</h2>
 <div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
 <html>
 <body>
 <!--StartFragment--><h3 data-start="93" data-end="111">공지사항 (Notices)</h3>
 <div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
-<img width="1176" height="467" alt="image" src="https://github.com/user-attachments/assets/2417a152-c83c-45b0-8abf-464f2009e279" />
 
 
 </div></div><!--EndFragment-->
