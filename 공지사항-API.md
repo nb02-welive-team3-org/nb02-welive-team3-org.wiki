@@ -1,7 +1,7 @@
-📌 개요
+## 📌 개요
 공지사항은 아파트 입주민들한테 다양한 공지사항에 대해 알려주는 기능을 제공합니다.
 
-기술 스택
+### 기술 스택
 * Backend: Node.js + TypeScript + Express
 * Database: TypeORM + PostgreSQL
 * Validation: Zod
