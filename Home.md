@@ -11,7 +11,7 @@
 
 #### 🧾 기획 및 정의
 
-- 📄 [프로젝트 개요 및 기능 명세서](https://codeit.notion.site/1f46fd228e8d80cdbc7af27b082d118d)
+- 📄 [위리브 백엔드 API 명세(swagger)](https://api.welive-test.online/api/docs/)
 - 🧩 [역할 분담 (R&R)](./백엔드-R&R)
 - 🌲 [브랜치 전략](./브랜치-전략)
 
